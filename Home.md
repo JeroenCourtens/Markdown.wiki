@@ -1,1 +1,1 @@
-Welcome to the Markdown wiki!
+# Markdown is fun!
