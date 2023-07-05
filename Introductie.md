@@ -15,6 +15,8 @@
 * **Visual Studio Code** met de Markdown All in One Extentie geïnstalleerd is een prima Markdown editor.  
 Je kan in een splitscreen direct een preview zien van je markdown file. 
 
+* De officiële Markdown Guide vind je [hier](https://www.markdownguide.org/)
+
 # Syntax
 
 ## 1. Hoofdingen 
@@ -104,13 +106,10 @@ dikgedrukt cursief = ***dikgedrukt cursief***
 
 doorstreept = ~~doorstreept~~
 
-onderlijnt = __onderlijnt__
+onderlijnt = <ins>onderlijnt</ins>
 
-onderlijnt cursief = __*onderlijnt cursief*__
+Alles = <ins>***~~Alles~~***</ins>
 
-onderlijnt dikgedrukt = __**onderlijnt dikgedrukt**__
-
-onderlijnt dikgedrukt cursief = __***onderlijnt dikgedrukt cursief***__
 ```
 cursief = *cursief*
 
@@ -120,13 +119,9 @@ dikgedrukt cursief = ***dikgedrukt cursief***
 
 doorstreept = ~~doorstreept~~
 
-onderlijnt = __onderlijnt__
+onderlijnt = **<ins>onderlijnt</ins>**
 
-onderlijnt cursief = __*onderlijnt cursief*__
-
-onderlijnt dikgedrukt = __**onderlijnt dikgedrukt**__
-
-onderlijnt dikgedrukt cursief = __***onderlijnt dikgedrukt cursief***__
+Alles = <ins>***~~Alles~~***</ins>
 
 ## 6. Lijsten
 
@@ -199,7 +194,30 @@ Als je op [deze link][link_ID] klikt kom je op de wiki van markdown terecht.
 
 [link_ID]: https://en.wikipedia.org/wiki/Lightweight_markup_language "Dit is de tekst van de tooltip"
 
-## Afbeeldingen
+### c. Snelle link
+
+Je kan een url ook gewoon als link laten verschijnen door er de url te plaatsen tussen <>. 
+
+```
+<https://en.wikipedia.org/wiki/Lightweight_markup_language>
+```
+<https://en.wikipedia.org/wiki/Lightweight_markup_language>
+
+### d. Link naar een header binnen een document
+
+Als je een link wil naar een header, dan moet je de header-ID invoegen tussen de ronde haakjes. De header-ID maak je door rekening te houden met volgende regels:
+1. Alle tekst omzetten naar lowercase
+2. Alles wat geen tekst is verwijderen (leestekens, HTML, ...)
+3. Spaties omzetten naar koppelteken (meerdere spaties = 1 koppelteken) 
+
+```
+Een link naar '### b. Referenced links' wordt:
+[Referenced links](#b-referenced-links)
+```
+Een link naar '### b. Referenced links' wordt:
+[Referenced links](#b-referenced-links)
+
+## 8. Afbeeldingen
 
 ### a. Inline afbeeldingen 
 Om een link te integreren in een tekst maak je gebruik van ![] gevolgd door ().
@@ -214,3 +232,29 @@ Tussen de vierkante haken plaats je de naam van de afbeelding en tussen de ronde
 
 Zelfde als [Referenced links](#b-referenced-links) maar dan met een '!' ervoor.
 
+
+
+## 9. Emojis
+
+## 10. Code
+
+Je kan programma code weergeven in markdown door gebruik te maken van een codeblock. Dit doe je door 3 backticks te plaatsen op de lijn voor en de lijn na je code. Als je na de eerste backticks de programmeertaal specifieert, zal de juiste syntax highlighting toegepast worden.
+
+```
+    ```json
+    {
+      "voornaam": "Jeroen",
+      "familienaam": "Courtens"
+    }
+
+    ```
+```
+
+wordt als volgt weergegeven:
+```json
+    {
+      "voornaam": "Jeroen",
+      "familienaam": "Courtens"
+    }
+
+```
