@@ -175,9 +175,11 @@ Om een link te integreren in een tekst maak je gebruik van [] gevolgd door ().
 Tussen de vierkante haken plaats je de tekst die geassocieerd is met de link en tussen de ronde haken plaats je de url. Je kan de url ook laten volgen door een tekst voor de tooltip die verschijnt als je met je muis over de link gaat.
 
 ```markdown
-Als je op [deze link](https://en.wikipedia.org/wiki/Lightweight_markup_language "Dit is de tekst van de tooltip") klikt kom je op de wiki van markdown terecht
+Als je op [deze link](https://en.wikipedia.org/wiki/Lightweight_markup_language "Dit is de tekst van de tooltip") 
+klikt kom je op de wiki van markdown terecht
 ```
-*Als je op [deze link](https://en.wikipedia.org/wiki/Lightweight_markup_language "Dit is de tekst van de tooltip") klikt kom je op de wiki van markdown terecht*
+*Als je op [deze link](https://en.wikipedia.org/wiki/Lightweight_markup_language "Dit is de tekst van de tooltip") 
+klikt kom je op de wiki van markdown terecht*
 
 ### b. Referenced links
 
