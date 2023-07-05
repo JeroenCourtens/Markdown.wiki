@@ -1,3 +1,15 @@
-* [Homepagina](home)
+* [Wat is Markdown?](Introductie#wat-is-markdown)
+* [Waarom Markdown?](Introductie#waarom-markdown)
+* [Tools voor Markdown](Introductie#tools-voor-markdown) 
 * [Syntax](Introductie#syntax)
-    * [Wat is Markdown](Introductie#wat-is-markdown) 
+    * [Hoofdingen](Introductie#1-hoofdingen)
+    * [Lijnen](Introductie#2-lijnen)
+    * [Paragrafen](Introductie#3-paragrafen)
+    * [Quotes](Introductie#4-quotes)
+    * [Accentueringen](Introductie#5-accentueringen-in-een-tekst)
+    * [Lijsten](Introductie#6-lijsten)
+    * [Links](Introductie#7-links)
+    * [Afbeeldingen](Introductie#8-afbeeldingen)
+    * [Code](Introductie#10-Code)
+    
+    
