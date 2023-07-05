@@ -180,7 +180,7 @@ Tussen de vierkante haken plaats je de naam van de afbeelding en tussen de ronde
 ![Markdown symbool](https://d33wubrfki0l68.cloudfront.net/f1f475a6fda1c2c4be4cac04033db5c3293032b4/513a4/assets/images/markdown-mark-white.svg "Dit is de tekst van de tooltip")
 ```
 ![Markdown symbool](https://d33wubrfki0l68.cloudfront.net/f1f475a6fda1c2c4be4cac04033db5c3293032b4/513a4/assets/images/markdown-mark-white.svg "Dit is de tekst van de tooltip")
-![Markdown symbool](https://en.wikipedia.org/wiki/Markdown#/media/File:Markdown-mark.svg "Dit is de tekst van de tooltip")
+![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg "Dit is de tekst van de tooltip")
 
 ### b. Referenced afbeeldingen
 
