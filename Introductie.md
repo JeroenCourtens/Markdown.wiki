@@ -10,6 +10,11 @@
 * Gemakkelijke opmaak (Vet, cursief, hoofdingen en lijsten)
 * Eenvoudige omzetting van tekst naar HTML om zo op een eenvoudige manier inhoud te maken voor het WorldWideWeb.
 
+# Tools voor Markdown
+
+* **Visual Studio Code** met de Markdown All in One Extentie geïnstalleerd is een prima Markdown editor.  
+Je kan in een splitscreen direct een preview zien van je markdown file. 
+
 # Syntax
 
 ## 1. Hoofdingen 
@@ -91,13 +96,37 @@ Je kan quotes dus nesten
 ## 5. Accentueringen in een tekst
 
 ```
-**Deze tekst is vet**
-*Deze tekst is cursief*
-_Net zoals deze_
+cursief = *cursief*
+
+dikgedrukt = **dikgedrukt**
+
+dikgedrukt cursief = ***dikgedrukt cursief***
+
+doorstreept = ~~doorstreept~~
+
+onderlijnt = __onderlijnt__
+
+onderlijnt cursief = __*onderlijnt cursief*__
+
+onderlijnt dikgedrukt = __**onderlijnt dikgedrukt**__
+
+onderlijnt dikgedrukt cursief = __***onderlijnt dikgedrukt cursief***__
 ```
-**Deze tekst is vet**  
-*Deze tekst is cursief*  
-_Net zoals deze_
+cursief = *cursief*
+
+dikgedrukt = **dikgedrukt**
+
+dikgedrukt cursief = ***dikgedrukt cursief***
+
+doorstreept = ~~doorstreept~~
+
+onderlijnt = __onderlijnt__
+
+onderlijnt cursief = __*onderlijnt cursief*__
+
+onderlijnt dikgedrukt = __**onderlijnt dikgedrukt**__
+
+onderlijnt dikgedrukt cursief = __***onderlijnt dikgedrukt cursief***__
 
 ## 6. Lijsten
 
@@ -177,11 +206,11 @@ Om een link te integreren in een tekst maak je gebruik van ![] gevolgd door ().
 Tussen de vierkante haken plaats je de naam van de afbeelding en tussen de ronde haken plaats je de url van de afbeelding. Je kan de url ook laten volgen door een tekst voor de tooltip die verschijnt als je met je muis over de afbeelding gaat.
 
 ```
-![Markdown symbool](https://d33wubrfki0l68.cloudfront.net/f1f475a6fda1c2c4be4cac04033db5c3293032b4/513a4/assets/images/markdown-mark-white.svg "Dit is de tekst van de tooltip")
+![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg "Dit is de tekst van de tooltip")
 ```
-![Markdown symbool](https://d33wubrfki0l68.cloudfront.net/f1f475a6fda1c2c4be4cac04033db5c3293032b4/513a4/assets/images/markdown-mark-white.svg "Dit is de tekst van de tooltip")
 ![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg "Dit is de tekst van de tooltip")
 
 ### b. Referenced afbeeldingen
 
 Zelfde als [Referenced links](#b-referenced-links) maar dan met een '!' ervoor.
+
