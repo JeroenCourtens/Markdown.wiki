@@ -25,27 +25,29 @@ Met 1 of meerdere `#` kan je verschillende hoofdingen maken zoals in het onderst
 ###### H6
 ```
 
-# H1
+# *H1*
 
-## H2
+## *H2*
 
-### H3
+### *H3*
 
-#### H4
+#### *H4*
 
-##### H5
+##### *H5*
 
-###### H6
+###### *H6*
 
 
 ## 2. Lijnen
 
-Met 3 of meer underscores creëer je een lijn:
+Met 3 of meer underscores of dashes creëer je een lijn:
 
 ```markdown
 ___
+---
 ```
 ___
+---
 
 ## 3. Paragrafen
 
@@ -57,7 +59,7 @@ Dit resulteert in slechts 1 blanco lijn
 
 
 ```
-Dit resulteert in slechts 1 blanco lijn
+*Dit resulteert in slechts 1 blanco lijn*
 
 
 
@@ -67,13 +69,13 @@ maar dit resulteert niet in een enter in HTML. Wil je toch een nieuwe lijn bij h
 Dan zal je wel op een nieuwe lijn beginnen.
 ```
 
-Dit is een lijn met een enter
+*Dit is een lijn met een enter
 maar dit resulteert niet in een enter in HTML. Wil je toch een nieuwe lijn bij het begin van een zin, dan moet je 2 spaties en een shift+enter gebruiken.  
-Dan zal je wel op een nieuwe lijn beginnen.
+Dan zal je wel op een nieuwe lijn beginnen.*
 
 ## 4. Quotes
 
-Om een quote te maken in een tekstblok gebruik je een of meerdere >
+Om een quote te maken in een tekstblok gebruik je een of meerdere '>'
 
 ```markdown
 In deze tekst staat een quote:
@@ -146,15 +148,39 @@ Dit is geen genummerde lijst:
 ### a. Inline links
 
 Om een link te integreren in een tekst maak je gebruik van [] gevolgd door ().
-Tussen de vierkante haken plaats je de tekst die geassocieerd is met de link en tussen de ronde haken plaats je de url. Na de url kan je ook nog een tekst toevoegen voor een tooltip Bv.:
+Tussen de vierkante haken plaats je de tekst die geassocieerd is met de link en tussen de ronde haken plaats je de url. Je kan de url ook laten volgen door een tekst voor de tooltip die verschijnt als je met je muis over de link gaat.
 
 ```markdown
-Als je op [deze link](https://en.wikipedia.org/wiki/Lightweight_markup_language "Deze tekst verschijnt als je met je muis over de link passeert") klikt kom je op de wiki van markdown terecht
+Als je op [deze link](https://en.wikipedia.org/wiki/Lightweight_markup_language "Dit is de tekst van de tooltip") klikt kom je op de wiki van markdown terecht
 ```
-*Als je op [deze link](https://en.wikipedia.org/wiki/Lightweight_markup_language) klikt kom je op de wiki van markdown terecht*
+*Als je op [deze link](https://en.wikipedia.org/wiki/Lightweight_markup_language "Dit is de tekst van de tooltip") klikt kom je op de wiki van markdown terecht*
 
-### Referenced links
+### b. Referenced links
 
-´´´
+Referenced links zijn links waarbij je de url niet direct meegeeft in de ronde haken, maar ergens anders in het document. Dit is handig om bv. al de links onderaan het document te groeperen. Hiertoe laat je het eerste paar vierkante haken volgen door een tweede paar met daarin een vrij gekozen ID. Onderaan kan je dan de url aan de ID koppelen op volgende wijze:
 
-referenced
+
+```
+Als je op [deze link][link_ID] klikt kom je op de wiki van markdown terecht.
+
+[link_ID]: https://en.wikipedia.org/wiki/Lightweight_markup_language 
+```
+
+*Als je op [deze link][link_ID] klikt kom je op de wiki van markdown terecht.*
+
+[link_ID]: https://en.wikipedia.org/wiki/Lightweight_markup_language "Dit is de tekst van de tooltip"
+
+## Afbeeldingen
+
+### a. Inline afbeeldingen 
+Om een link te integreren in een tekst maak je gebruik van ![] gevolgd door ().
+Tussen de vierkante haken plaats je de naam van de afbeelding en tussen de ronde haken plaats je de url van de afbeelding. Je kan de url ook laten volgen door een tekst voor de tooltip die verschijnt als je met je muis over de afbeelding gaat.
+
+```
+![Markdown symbool](https://d33wubrfki0l68.cloudfront.net/f1f475a6fda1c2c4be4cac04033db5c3293032b4/513a4/assets/images/markdown-mark-white.svg "Dit is de tekst van de tooltip")
+```
+![Markdown symbool](https://d33wubrfki0l68.cloudfront.net/f1f475a6fda1c2c4be4cac04033db5c3293032b4/513a4/assets/images/markdown-mark-white.svg "Dit is de tekst van de tooltip")
+
+### b. Referenced afbeeldingen
+
+Zelfde als [Referenced links](#b.-Referenced-links) maar dan met een '!' ervoor.
