@@ -231,10 +231,9 @@ Tussen de vierkante haken plaats je de naam van de afbeelding en tussen de ronde
 
 ```
 ![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/
-99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg   
-"Dit is de tekst van de tooltip")
+99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg "Tooltiptekst")
 ```
-![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg "Dit is de tekst van de tooltip")
+![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg "Tooltiptekst")
 
 ### b. Referenced afbeeldingen
 
