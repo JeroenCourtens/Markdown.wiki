@@ -12,7 +12,7 @@
 
 # Tools voor Markdown
 
-* **Visual Studio Code** met de Markdown All in One Extentie geïnstalleerd is een prima Markdown editor.  
+* **Visual Studio Code** is een prima Markdown editor.  
 Je kan in een splitscreen direct een preview zien van je markdown file. 
 
 * De officiële Markdown Guide vind je [hier](https://www.markdownguide.org/)
