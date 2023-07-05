@@ -230,7 +230,8 @@ Om een link te integreren in een tekst maak je gebruik van ![] gevolgd door ().
 Tussen de vierkante haken plaats je de naam van de afbeelding en tussen de ronde haken plaats je de url van de afbeelding. Je kan de url ook laten volgen door een tekst voor de tooltip die verschijnt als je met je muis over de afbeelding gaat.
 
 ```
-![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg   
+![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/
+99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg   
 "Dit is de tekst van de tooltip")
 ```
 ![Markdown symbool](https://raw.githubusercontent.com/dcurtis/markdown-mark/99572b4a4f71b4ea2b1186a30f440ff2fcf66d27/svg/markdown-mark.svg "Dit is de tekst van de tooltip")
