@@ -1,1 +1,2 @@
-[Homepagina](home)
+* [Homepagina](home)
+* [Syntax](Introductie#syntax)
