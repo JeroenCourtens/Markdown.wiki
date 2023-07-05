@@ -8,7 +8,7 @@
 
 * Elimineert HTML-tags
 * Gemakkelijke opmaak (Vet, cursief, hoofdingen en lijsten)
-* Eenvoudige omzetting van tekst naar HTML om zo op een eenvoudige manier inhoud te maken voor het WWW.
+* Eenvoudige omzetting van tekst naar HTML om zo op een eenvoudige manier inhoud te maken voor het WorldWideWeb.
 
 # Syntax
 
@@ -84,7 +84,7 @@ In deze tekst staat een quote:
 ```
 *In deze tekst staat een quote:*
 > *Dit is een quote*
->> *En dit is een quote in een quote*
+>> *En dit is een quote in een quote* 
 
 Je kan quotes dus nesten
 
@@ -180,7 +180,8 @@ Tussen de vierkante haken plaats je de naam van de afbeelding en tussen de ronde
 ![Markdown symbool](https://d33wubrfki0l68.cloudfront.net/f1f475a6fda1c2c4be4cac04033db5c3293032b4/513a4/assets/images/markdown-mark-white.svg "Dit is de tekst van de tooltip")
 ```
 ![Markdown symbool](https://d33wubrfki0l68.cloudfront.net/f1f475a6fda1c2c4be4cac04033db5c3293032b4/513a4/assets/images/markdown-mark-white.svg "Dit is de tekst van de tooltip")
+![Markdown symbool](https://en.wikipedia.org/wiki/Markdown#/media/File:Markdown-mark.svg "Dit is de tekst van de tooltip")
 
 ### b. Referenced afbeeldingen
 
-Zelfde als [Referenced links](#b.-Referenced-links) maar dan met een '!' ervoor.
+Zelfde als [Referenced links](#b-referenced-links) maar dan met een '!' ervoor.
