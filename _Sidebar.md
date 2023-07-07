@@ -11,6 +11,6 @@
     * [Links](Syntax#7-links)
     * [Afbeeldingen](Syntax#8-afbeeldingen)
     * [Code](Syntax#10-Code)
-* [Converteren naar andere formaten](ConvertMarkDownToPDF)
+* [Converteren naar andere formaten](ConvertMarkDown)
     
     
