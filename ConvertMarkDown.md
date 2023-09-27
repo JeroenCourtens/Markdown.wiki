@@ -1,9 +1,17 @@
 # Hoe kan je een markdownfile omzetten naar een ander type file
 
 ## Tools
+
+### Pandoc
 Om markdown te converteren naar een andere soort bestand gebruik ik volgende software pakketten:
 * [**Pandoc**](https://pandoc.org/installing.html) is een cli-tool waarmee je markdown kan omzetten naar heel wat andere formaten (docx, LaTeX, PDF,... ) 
 * [**MikTeX**](https://miktex.org/) is een TeX distributie die gebruikt wordt door Pandoc om documenten om te zetten
+
+### Marktext
+Installeren via chocolatey:
+```powershell
+choco install marktext
+```
 
 ## Stappenplan
 
