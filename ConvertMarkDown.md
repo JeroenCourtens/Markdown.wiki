@@ -8,7 +8,9 @@ Om markdown te converteren naar een andere soort bestand gebruik ik volgende sof
 * [**MikTeX**](https://miktex.org/) is een TeX distributie die gebruikt wordt door Pandoc om documenten om te zetten
 
 ### Marktext
+
 Installeren via chocolatey:
+
 ```powershell
 choco install marktext
 ```
