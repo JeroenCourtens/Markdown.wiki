@@ -85,7 +85,7 @@ dikgedrukt cursief = ***dikgedrukt cursief***
 
 doorstreept = ~~doorstreept~~
 
-onderlijnt = <ins>onderlijnt</ins>
+onderlijnd = <ins>onderlijnd</ins>
 
 Alles = <ins>***~~Alles~~***</ins>
 
